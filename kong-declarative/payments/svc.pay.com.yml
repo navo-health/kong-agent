@@ -1,0 +1,18 @@
+_format_version: '1.1'
+services:
+- name: svc-pay-com
+  host: svc.pay.com
+  path: /v1
+  routes:
+  - name: svc-pay-com-xyz
+    paths:
+    - /pay/uat(n1|n2|n3|n4)/abc
+    strip_path: true
+    hosts:
+    - a.example.com
+  - name: svc-pay-com-abc
+    paths:
+    - /pay/abc
+    strip_path: true
+    hosts:
+    - c.example.com

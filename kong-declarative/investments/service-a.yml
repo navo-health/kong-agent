@@ -1,0 +1,14 @@
+_format_version: "1.1"
+services:
+  - name: flask_app_2
+    host: flask-app-2
+    path: /api
+    port: 5001
+    protocol: http
+    routes:
+      - name: flask_route_2
+        hosts:
+          - dummy.uat.dbs.com
+        paths:
+          - /sample2
+        strip_path: true
